@@ -1,0 +1,55 @@
+#!/usr/bin/env python3
+# SPDX-License-Identifier: AGPL-3.0-or-later
+"""Git post-commit hook: one `commit` line in the event stream of the task (docs/EVENTS.md, docs/AGENTS.md).
+
+WHAT: after every commit, appends {"kind":"commit","repo":<folder name of the repo>,"sha":<HEAD>,"subject":<first line of the message>} to the
+      stream of the task named by GEHIRN_TASK_DIR (under GEHIRN_ROOT) through `gehirn.event.run`. GEHIRN_AGENT names the agent (default `other`).
+WHY SO: written in Python, not in shell: git is called with an argument list, so a subject like `$(rm -rf x)` or a quote is just text. The subject is cut
+        at 300 characters (the schema limit) instead of losing the line. It is the one place where the subject of a commit leaves git; the
+        reader redacts it like any other text.
+        Fail-open: this hook never makes a commit fail or wait (a post-commit status is ignored by git anyway, but a traceback is noise).
+USAGE:  ln -s /path/to/gehirn/contrib/git-post-commit REPO/.git/hooks/post-commit      (or copy it; then set GEHIRN_HOME to the clone of gehirn)
+        environment: GEHIRN_ROOT, GEHIRN_TASK_DIR (both needed, else the hook does nothing), GEHIRN_AGENT (optional), GEHIRN_HOME (optional)
+PITFALLS: the repo name is the name of the top folder; a name the schema does not accept (spaces) becomes `repo`. Amending or rebasing runs the hook
+          once per new commit, so the stream shows each one. Write code, comments and commit messages in English.
+"""
+import os
+import subprocess
+import sys
+
+SUBJECT_MAX = 300
+
+
+def git(*args):
+    out = subprocess.run(["git", *args], capture_output=True, text=True, errors="replace", timeout=10, check=True)
+    return out.stdout.strip()
+
+
+def main():
+    root, task = os.environ.get("GEHIRN_ROOT"), os.environ.get("GEHIRN_TASK_DIR")
+    if not (root and task):
+        return 0
+    sys.path[:0] = [p for p in (os.environ.get("GEHIRN_HOME"),) if p]
+    try:
+        from gehirn import event, events
+    except ImportError:
+        sys.path.append(os.path.dirname(os.path.dirname(os.path.realpath(__file__))))
+        from gehirn import event, events
+    top = git("rev-parse", "--show-toplevel")
+    repo = os.path.basename(top)
+    if not events.NAME_RE.fullmatch(repo):
+        repo = "repo"
+    agent = os.environ.get("GEHIRN_AGENT")
+    code = event.run(root=root, task=task, kind="commit", agent=agent if agent in events.AGENTS else "other", src="git",
+                     fields={"repo": repo, "sha": git("rev-parse", "HEAD"), "subject": git("log", "-1", "--format=%s")[:SUBJECT_MAX] or "(no subject)"})
+    if code:
+        print("git-post-commit: the writer refused, nothing written", file=sys.stderr)
+    return 0
+
+
+if __name__ == "__main__":
+    try:
+        main()  # always returns 0; falling off the end exits 0 as well
+    except BaseException as exc:  # fail-open; only the type is printed
+        print("git-post-commit: error (%s), nothing written" % type(exc).__name__, file=sys.stderr)
+        sys.exit(0)

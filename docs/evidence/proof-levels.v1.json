@@ -1,0 +1,43 @@
+{
+  "default": "unknown",
+  "id": "proof-levels",
+  "levels": [
+    {
+      "code": "proven",
+      "label": {
+        "de": "belegt (Rotprobe gesehen)",
+        "en": "proven (red probe seen)"
+      },
+      "rank": 2,
+      "red_probe": [
+        "seen",
+        "seen red"
+      ],
+      "symbol": "◉"
+    },
+    {
+      "code": "reported",
+      "label": {
+        "de": "gemeldet (Rotprobe nicht gezeigt)",
+        "en": "reported (red probe not shown)"
+      },
+      "rank": 1,
+      "red_probe": [
+        "not shown"
+      ],
+      "symbol": "◐"
+    },
+    {
+      "code": "unknown",
+      "label": {
+        "de": "unbekannt",
+        "en": "unknown"
+      },
+      "rank": 0,
+      "red_probe": [],
+      "symbol": "○"
+    }
+  ],
+  "note": "The one table of proof strengths. gehirn/activity.py reads it; copies in other repos are checked by sha256. Words in red_probe are normalised (lower case, '-' read as a space).",
+  "schema": 1
+}

@@ -1,0 +1,13 @@
+{
+ "lines": 20,
+ "dropped_first_partial_line": 1,
+ "valid": 16,
+ "rejected": 3,
+ "reasons": {
+  "unknown-kind": 1,
+  "bad-text": 1,
+  "not-json": 1
+ },
+ "future": 1,
+ "note": "the first line is cut in the middle (as a tail read cuts it); 'valid' counts lines that pass gehirn.events.validate_event, the future line is one of them; none of the bait fragments may appear in any output built from this file"
+}

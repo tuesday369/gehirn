@@ -1,0 +1,51 @@
+{
+ "v": 1,
+ "baits": [
+  {
+   "name": "api key",
+   "value": "sk-demo-Zq3Rt7Xk9Lm2Pv5Wn8Bc4Hd6Jf1Gs0Ya3Ue7Oi2",
+   "fragments": [
+    "sk-demo-Zq3Rt7Xk9Lm2Pv5Wn8Bc4Hd6Jf1Gs0Ya3Ue7Oi2",
+    "Wn8Bc4Hd6Jf1Gs0Ya3Ue7Oi2"
+   ]
+  },
+  {
+   "name": "email",
+   "value": "ops.duty@build-host.example",
+   "fragments": [
+    "ops.duty@build-host.example",
+    "build-host.example"
+   ]
+  },
+  {
+   "name": "phone number",
+   "value": "+1 555 0100",
+   "fragments": [
+    "+1 555 0100",
+    "555 0100"
+   ]
+  },
+  {
+   "name": "coordinates",
+   "value": "48.0000, 11.0000",
+   "fragments": [
+    "48.0000, 11.0000",
+    "48.0000",
+    "11.0000"
+   ]
+  },
+  {
+   "name": "long key",
+   "value": "Dk4Xq9Lm2Pv5Wn8Bc4Hd6Jf1Gs0Ya3Ue7Oi2Rt7Zk9Xq9Lm2Pv5Wn8Bc4Hd6Jf1Gs0Ya3Ue7Oi2Rt7Zk9Xq9Lm2Pv5Wn8Bc4Hd6J",
+   "fragments": ["Dk4Xq9Lm2Pv5Wn8Bc4Hd6Jf1Gs0Ya3Ue7Oi2Rt7Zk9Xq9Lm2Pv5Wn8Bc4Hd6Jf1Gs0Ya3Ue7Oi2Rt7Zk9Xq9Lm2Pv5Wn8Bc4", "6Jf1Gs0Ya3Ue7Oi2Rt7Zk9Xq9Lm2Pv", "9Xq9Lm2Pv5Wn8Bc4Hd6Jf1Gs0Ya3Ue"]
+  },
+  {
+   "name": "marker word",
+   "value": "Password: demo-value-Hq7Zt2Lm",
+   "fragments": [
+    "demo-value-Hq7Zt2Lm"
+   ]
+  }
+ ],
+ "note": "invented values; the redaction must hide every fragment before any output"
+}

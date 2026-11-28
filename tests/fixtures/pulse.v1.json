@@ -1,0 +1,49 @@
+{
+ "v": 1,
+ "stand": "2026-10-25T20:38:00",
+ "alter_min": 0,
+ "cut": false,
+ "tasks": [
+  {
+   "id": "a1b2c3d4e5f60",
+   "l": "fresh",
+   "la": 1,
+   "alive_n": 12,
+   "steps_n": 14,
+   "last_kind": "test",
+   "last_at": "2026-10-25T20:36:10",
+   "last_text": "12 of 12 tests passed"
+  },
+  {
+   "id": "a2c3d4e5f6a10",
+   "l": "quiet",
+   "la": 47,
+   "alive_n": 5,
+   "steps_n": 0,
+   "last_kind": null,
+   "last_at": null,
+   "last_text": null
+  },
+  {
+   "id": "a3d4e5f6a1b20",
+   "l": "old",
+   "la": 310,
+   "alive_n": 9,
+   "steps_n": 3,
+   "last_kind": "error",
+   "last_at": "2026-10-25T15:20:00",
+   "last_text": "request failed, header was Authorization: [key]"
+  }
+ ],
+ "repos": [
+  {
+   "id": "g4e5f6a1b2c30",
+   "commit": "3f9a2c1"
+  },
+  {
+   "id": "g5f6a1b2c3d40",
+   "commit": "9d01b7e"
+  }
+ ],
+ "note": "shape of /gehirn/pulse.v1; texts <= 160 characters, redacted first; the example values are invented"
+}

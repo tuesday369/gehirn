@@ -1,0 +1,47 @@
+{
+ "v": 1,
+ "note": "invented hook inputs in the shape Claude Code sends on stdin; a double-brace bait marker is replaced by the value of tests/fixtures/w3d-baits.json before use. No real session was recorded.",
+ "tool_inputs": {
+  "edit": {
+   "session_id": "s-demo-1", "transcript_path": "/work/transcripts/demo.jsonl", "cwd": "/work/demo-repo", "hook_event_name": "PostToolUse",
+   "tool_name": "Edit",
+   "tool_input": {"file_path": "/work/demo-repo/gehirn/cache.py", "old_string": "token = \"{{bait:marker word}}\"", "new_string": "token = None"},
+   "tool_response": {"filePath": "/work/demo-repo/gehirn/cache.py", "success": true}
+  },
+  "write": {
+   "session_id": "s-demo-1", "transcript_path": "/work/transcripts/demo.jsonl", "cwd": "/work/demo-repo", "hook_event_name": "PostToolUse",
+   "tool_name": "Write",
+   "tool_input": {"file_path": "docs/notes.md", "content": "contact {{bait:email}} or call {{bait:phone number}}"},
+   "tool_response": {"type": "create", "filePath": "docs/notes.md"}
+  },
+  "read": {
+   "session_id": "s-demo-1", "transcript_path": "/work/transcripts/demo.jsonl", "cwd": "/work/demo-repo", "hook_event_name": "PostToolUse",
+   "tool_name": "Read",
+   "tool_input": {"file_path": "/work/demo-repo/config/settings.ini"},
+   "tool_response": {"type": "text", "file": {"content": "api = {{bait:api key}}\nplace = {{bait:coordinates}}"}}
+  },
+  "bash": {
+   "session_id": "s-demo-1", "transcript_path": "/work/transcripts/demo.jsonl", "cwd": "/work/demo-repo", "hook_event_name": "PostToolUse",
+   "tool_name": "Bash",
+   "tool_input": {"command": "curl -H \"Authorization: {{bait:api key}}\" https://api.example/v1 # {{bait:long key}}", "description": "call the demo API for {{bait:email}}"},
+   "tool_response": {"stdout": "{{bait:marker word}}", "stderr": "", "interrupted": false}
+  },
+  "unknown": {
+   "session_id": "s-demo-1", "transcript_path": "/work/transcripts/demo.jsonl", "cwd": "/work/demo-repo", "hook_event_name": "PostToolUse",
+   "tool_name": "FrobnicateTool",
+   "tool_input": {"payload": "{{bait:long key}}", "file_path": "/elsewhere/{{bait:api key}}.txt"},
+   "tool_response": "{{bait:phone number}}"
+  }
+ },
+ "lifecycle_inputs": {
+  "start": {"session_id": "s-demo-1", "transcript_path": "/work/transcripts/demo.jsonl", "cwd": "/work/demo-repo", "hook_event_name": "SessionStart", "source": "startup"},
+  "stop": {"session_id": "s-demo-1", "transcript_path": "/work/transcripts/demo.jsonl", "cwd": "/work/demo-repo", "hook_event_name": "Stop", "stop_hook_active": false},
+  "subagent_start": {"session_id": "s-demo-1", "cwd": "/work/demo-repo", "hook_event_name": "SubagentStart", "agent_id": "a1", "agent_type": "{{bait:marker word}}"},
+  "subagent_stop": {"session_id": "s-demo-1", "cwd": "/work/demo-repo", "hook_event_name": "SubagentStop", "stop_hook_active": false, "agent_type": "{{bait:marker word}}"},
+  "end": {"session_id": "s-demo-1", "cwd": "/work/demo-repo", "hook_event_name": "SessionEnd", "reason": "other"}
+ },
+ "ignored_inputs": {
+  "prompt": {"session_id": "s-demo-1", "cwd": "/work/demo-repo", "hook_event_name": "UserPromptSubmit", "prompt": "please use {{bait:api key}} and tell {{bait:email}}"},
+  "no_event": {"session_id": "s-demo-1", "cwd": "/work/demo-repo", "tool_name": "Edit", "tool_input": {"file_path": "x.py"}}
+ }
+}

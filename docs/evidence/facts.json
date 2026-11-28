@@ -1,0 +1,65 @@
+{
+  "code_hash": "963225f4fc7d7d54c59bac95be8b58a397097b90135dbe7b009f7d7a5414c633",
+  "measured": "2026-11-29",
+  "probe_runs": {
+    "demo": {
+      "of": 17,
+      "red": 17
+    },
+    "graph": {
+      "of": 33,
+      "red": 33
+    },
+    "server": {
+      "of": 63,
+      "red": 63
+    }
+  },
+  "schema": 1,
+  "static": {
+    "javascript_lines": 777,
+    "mutants": {
+      "demo": 17,
+      "graph": 33,
+      "server": 63
+    },
+    "python_files": 18,
+    "python_lines": 6609,
+    "test_files": 84,
+    "test_ids_sha256": "769bf9b41c5ede321f3375a220a253c6c3dad08b4668f366fde1cc25b0c5f91b",
+    "tests_discovered": 840,
+    "third_party_imports": []
+  },
+  "suite_runs": [
+    {
+      "errors": 0,
+      "failed": 0,
+      "ok": 840,
+      "python": "3.14.4",
+      "ran": 840,
+      "seconds": 196,
+      "skipped": 0,
+      "test_ids_sha256": "769bf9b41c5ede321f3375a220a253c6c3dad08b4668f366fde1cc25b0c5f91b"
+    },
+    {
+      "errors": 0,
+      "failed": 0,
+      "ok": 840,
+      "python": "3.11.15",
+      "ran": 840,
+      "seconds": 181,
+      "skipped": 0,
+      "test_ids_sha256": "769bf9b41c5ede321f3375a220a253c6c3dad08b4668f366fde1cc25b0c5f91b"
+    },
+    {
+      "errors": 0,
+      "failed": 0,
+      "ok": 840,
+      "python": "3.13.14",
+      "ran": 840,
+      "seconds": 177,
+      "skipped": 0,
+      "test_ids_sha256": "769bf9b41c5ede321f3375a220a253c6c3dad08b4668f366fde1cc25b0c5f91b"
+    }
+  ]
+}

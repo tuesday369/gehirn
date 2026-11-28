@@ -1,0 +1,22 @@
+# bytecode and caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# virtual environments and packaging output
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+
+# editors and operating system
+.idea/
+.vscode/
+.DS_Store
+
+# local runs: demo data is written to a temporary folder, never into the clone
+gehirn-demo-*/
+*.log

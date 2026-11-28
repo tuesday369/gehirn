@@ -1,0 +1,172 @@
+gehirn - a read-only control room for AI coding agents
+Copyright (C) 2026 The gehirn authors
+
+This program is free software: you can redistribute it and/or modify it under
+the terms of the GNU Affero General Public License as published by the Free
+Software Foundation, either version 3 of the License, or (at your option) any
+later version. See the file LICENSE.
+
+Third-party components
+----------------------
+force-graph 1.52.0
+  MIT License, Copyright (c) 2018 Vasco Asturiano.
+  Shipped unmodified as gehirn/static/force-graph.min.js; the licence text
+  ships next to it as gehirn/static/LICENSE-force-graph.txt.
+  sha256 of the shipped file:
+  f59db59ba92ff5a76ed93d7a4d77a703b176260e5d9cd29f4f8eb4f6c369a629
+
+Packages inside force-graph.min.js
+  The file is a bundle: force-graph's own dependencies are compiled into it, and the
+  minified text carries no licence header for them. The list below comes from the
+  source map of the same npm package (force-graph 1.52.0, dist/force-graph.js.map;
+  dist/force-graph.min.js of that package is byte-identical to the shipped file).
+  For each package the source file in the map was compared with the file of the
+  published package, and the version named here is the one whose file is identical.
+  The licence is the one the published package declares; the copyright holders are
+  those named in its licence file. The texts follow the list.
+
+  ISC:
+    d3-array 3.2.4 -- Mike Bostock (2010-2023)
+    d3-color 3.1.0 -- Mike Bostock (2010-2022)
+    d3-dispatch 3.0.1 -- Mike Bostock (2010-2021)
+    d3-drag 3.0.0 -- Mike Bostock (2010-2021)
+    d3-interpolate 3.0.1 -- Mike Bostock (2010-2021)
+    d3-quadtree 3.0.1 -- Mike Bostock (2010-2021)
+    d3-scale 4.0.2 -- Mike Bostock (2010-2021)
+    d3-scale-chromatic 3.1.0 -- Mike Bostock (2010-2024); Cynthia Brewer, Mark Harrower and The Pennsylvania State University (2002)
+    d3-selection 3.0.0 -- Mike Bostock (2010-2021)
+    d3-timer 3.0.1 -- Mike Bostock (2010-2021)
+    d3-transition 3.0.1 -- Mike Bostock (2010-2021)
+    d3-zoom 3.0.0 -- Mike Bostock (2010-2021)
+    internmap 2.0.3 -- Mike Bostock (2021)
+
+  MIT:
+    @tweenjs/tween.js 25.0.0 -- Tween.js authors (2010-2012); easing equations Robert Penner (2001)
+    accessor-fn 1.5.3 -- Vasco Asturiano (2017)
+    bezier-js 6.1.4 -- Pomax (author field of the package; the package ships no licence file, its README says "This code is MIT licensed")
+    canvas-color-tracker 1.3.2 -- Vasco Asturiano (2018)
+    d3-binarytree 1.0.2 -- Vasco Asturiano (2017)
+    d3-force-3d 3.0.6 -- Vasco Asturiano (2017)
+    d3-octree 1.1.0 -- Vasco Asturiano (2017)
+    float-tooltip 1.7.5 -- Vasco Asturiano (2022)
+    index-array-by 1.4.2 -- Vasco Asturiano (2018)
+    kapsule 1.16.3 -- Vasco Asturiano (2017)
+    lodash-es 4.18.1 -- OpenJS Foundation and other contributors; based on Underscore.js, Jeremy Ashkenas, DocumentCloud and Investigative Reporters & Editors
+    preact 10.29.8 -- Jason Miller (2015-present)
+    style-inject 0.3.0 -- egoist (2015)
+    tinycolor2 1.6.0 -- Brian Grinstead
+
+  BSD-3-Clause:
+    d3-ease 3.0.1 -- Mike Bostock (2010-2021); Robert Penner (2001)
+
+Licence texts of the bundled packages
+
+ISC (the copyright lines are those listed above for each package)
+
+  Permission to use, copy, modify, and/or distribute this software for any purpose
+  with or without fee is hereby granted, provided that the above copyright notice
+  and this permission notice appear in all copies.
+
+  THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES WITH
+  REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF MERCHANTABILITY AND
+  FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY SPECIAL, DIRECT,
+  INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES WHATSOEVER RESULTING FROM LOSS
+  OF USE, DATA OR PROFITS, WHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE OR OTHER
+  TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF
+  THIS SOFTWARE.
+
+MIT (the copyright lines are those listed above for each package; for lodash-es
+the notice reads "Copyright OpenJS Foundation and other contributors" and "Based on
+Underscore.js, copyright Jeremy Ashkenas, DocumentCloud and Investigative Reporters
+& Editors"; for @tweenjs/tween.js "Copyright (c) 2010-2012 Tween.js authors" and
+"Easing equations Copyright (c) 2001 Robert Penner")
+
+  Permission is hereby granted, free of charge, to any person obtaining a copy
+  of this software and associated documentation files (the "Software"), to deal
+  in the Software without restriction, including without limitation the rights
+  to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+  copies of the Software, and to permit persons to whom the Software is
+  furnished to do so, subject to the following conditions:
+
+  The above copyright notice and this permission notice shall be included in all
+  copies or substantial portions of the Software.
+
+  THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+  IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+  FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+  AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+  LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+  OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+  SOFTWARE.
+
+BSD-3-Clause (d3-ease)
+
+  Copyright 2010-2021 Mike Bostock
+  Copyright 2001 Robert Penner
+  All rights reserved.
+
+  Redistribution and use in source and binary forms, with or without modification,
+  are permitted provided that the following conditions are met:
+
+  * Redistributions of source code must retain the above copyright notice, this
+    list of conditions and the following disclaimer.
+
+  * Redistributions in binary form must reproduce the above copyright notice,
+    this list of conditions and the following disclaimer in the documentation
+    and/or other materials provided with the distribution.
+
+  * Neither the name of the author nor the names of contributors may be used to
+    endorse or promote products derived from this software without specific prior
+    written permission.
+
+  THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND
+  ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED
+  WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
+  DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE LIABLE FOR
+  ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES
+  (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES;
+  LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON
+  ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+  (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
+  SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+three.js r180 (npm package three 0.180.0)
+  MIT License, Copyright (c) 2010-2025 three.js authors. The licence text ships next to the
+  files as gehirn/static/LICENSE-three.txt.
+  Files (taken from the npm tarball three-0.180.0.tgz, sha512
+  sha512-o+qycAMZrh+TsE01GqWUxUIKR1AL0S8pq7zDkYOQw8GqfX8b8VoCKYUoHbhiX5j+7hr8XsuHDVU6+gkQJQKg9w==,
+  equal to the registry's dist.integrity):
+    gehirn/static/three.module.js   build/three.module.js, unchanged
+      sha256 c8211c69345d2e9949dc7a8ac969380497aa0600a5a8ac6a459c8cd02dd9cb8a
+    gehirn/static/three.core.js     build/three.core.js, unchanged
+      sha256 eb077d2417f61d3e6d9264c317cabc4ea35769ed6b0ab533067292a550784c20
+    gehirn/static/OrbitControls.js  examples/jsm/controls/OrbitControls.js with ONE changed line: the
+      last line of the import list reads `} from './three.module.js';` instead of `} from 'three';`
+      (a browser cannot resolve the bare name `three` without an import map, and the page has none)
+      sha256 of the original  b97879c748170baadeb3fb84cea1ffdf4674e283dc06042f34e2acb95a76042c
+      sha256 of the shipped file 06864a0fcb647730bfbc690b6c25a121199d716a3e299a40158509cbd247c3bf
+  The three files carry no dependency of their own; three.js has no runtime dependencies.
+
+gehirn-core.wasm (the Rust core, core/gehirn-core, AGPL-3.0-or-later like the rest of the repository)
+  Built from this repository by core/vendor.sh with rustc for wasm32-unknown-unknown; the crate has no dependency.
+  The compiled module contains parts of the Rust standard library and of the compiler's support library
+  (compiler-builtins, including its port of the C maths routines sin, cos and exp): MIT OR Apache-2.0, the maths
+  routines derived from musl and FreeBSD msun under their MIT / BSD-style licences. The texts ship with the Rust
+  toolchain (LICENSE-MIT, LICENSE-APACHE, COPYRIGHT of rust-lang/rust). The list below was checked against the strings of
+  the binary (security review before the release). Each part is MIT OR Apache-2.0 and is used here under MIT; the MIT
+  permission text is the one printed above for force-graph, with the copyright line of each part:
+    Rust standard library (core, alloc, std) of rustc 1.98.1 (commit 48a229ce)
+      MIT OR Apache-2.0, used under MIT. Copyrights in the Rust project are retained by their contributors
+      (COPYRIGHT of rust-lang/rust; authorship: https://thanks.rust-lang.org).
+    hashbrown 0.17.1
+      MIT OR Apache-2.0, used under MIT. Copyright (c) 2016 Amanieu d'Antras.
+    dlmalloc 0.2.13 (Rust port)
+      MIT OR Apache-2.0, used under MIT. Copyright (c) 2014 the author of the crate; the exact copyright line is
+      in the crate's LICENSE-MIT (https://crates.io/crates/dlmalloc/0.2.13). Whoever passes on a built module
+      copies that line in. The source release does not contain the module (it is built with core/vendor.sh).
+    compiler-builtins (shipped with the same toolchain)
+      MIT / Apache-2.0 as stated in its own files; its maths routines derive from musl (MIT) and FreeBSD msun (BSD-style).
+  gehirn/static/gehirn-core.wasm   sha256 8ebf92bd5daab76350ba089090a75b13596027f952057d7a3acc77d49818d091
+  gehirn/static/gehirn-core.js     the small shell around it (own code, copy of core/gehirn-core.js)
+
+Everything else is the Python standard library; there are no other dependencies.

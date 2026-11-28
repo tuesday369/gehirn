@@ -1,0 +1,163 @@
+{
+ "constants": {
+  "cortex": [
+   0.9,
+   0.98
+  ],
+  "flat": [
+   -0.45,
+   0.6
+  ],
+  "furrow": 0.035,
+  "gap": 0.08,
+  "half_axes": [
+   0.42,
+   0.72,
+   1.0
+  ],
+  "rho": {
+   "g": 0.65,
+   "p": 0.8,
+   "r": 0.25,
+   "t": 0.5
+  },
+  "tolerance": 1e-06
+ },
+ "points": [
+  {
+   "count": 1,
+   "index": 0,
+   "name": "centre",
+   "sector": 0,
+   "sort": "m",
+   "xyz": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "count": 1,
+   "index": 0,
+   "name": "rule-core",
+   "sector": 0,
+   "sort": "r",
+   "xyz": [
+    -0.475863346,
+    0.09786829,
+    0.206213304
+   ]
+  },
+  {
+   "count": 3,
+   "index": 0,
+   "name": "topic-frontal-right",
+   "sector": 1,
+   "sort": "t",
+   "xyz": [
+    0.47898898,
+    0.117151767,
+    0.487721886
+   ]
+  },
+  {
+   "count": 4,
+   "index": 1,
+   "name": "repo-parietal-left",
+   "sector": 2,
+   "sort": "g",
+   "xyz": [
+    -0.718712303,
+    0.151397775,
+    0.154664872
+   ]
+  },
+  {
+   "count": 2,
+   "index": 0,
+   "name": "plan-temporal-right",
+   "sector": 5,
+   "sort": "p",
+   "xyz": [
+    0.743052368,
+    -0.226580964,
+    0.267966008
+   ]
+  },
+  {
+   "count": 5,
+   "index": 0,
+   "name": "task-frontal-left-first",
+   "sector": 0,
+   "sort": "a",
+   "xyz": [
+    -0.489193037,
+    0.180105298,
+    0.902867914
+   ]
+  },
+  {
+   "count": 5,
+   "index": 4,
+   "name": "task-frontal-right-last",
+   "sector": 1,
+   "sort": "a",
+   "xyz": [
+    0.735830754,
+    -0.292717592,
+    0.588148192
+   ]
+  },
+  {
+   "count": 7,
+   "index": 2,
+   "name": "task-temporal-left-mid",
+   "sector": 4,
+   "sort": "a",
+   "xyz": [
+    -0.729238901,
+    -0.435994783,
+    0.227533041
+   ]
+  },
+  {
+   "count": 1,
+   "index": 0,
+   "name": "task-occipital-right-alone",
+   "sector": 7,
+   "sort": "a",
+   "xyz": [
+    0.530044813,
+    0.432138722,
+    -0.680046439
+   ]
+  },
+  {
+   "count": 9,
+   "index": 3,
+   "name": "task-parietal-left-of-nine",
+   "sector": 2,
+   "sort": "a",
+   "xyz": [
+    -0.260251746,
+    0.548443946,
+    0.201562731
+   ]
+  }
+ ],
+ "rank": {
+  "ids": [
+   "a000000000001",
+   "a000000000002",
+   "a000000000003",
+   "a000000000004"
+  ],
+  "ordered": [
+   "a000000000001",
+   "a000000000003",
+   "a000000000002",
+   "a000000000004"
+  ]
+ },
+ "v": 1
+}

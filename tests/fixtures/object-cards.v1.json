@@ -1,0 +1,2015 @@
+{
+ "PLAN-alder-cache": {
+  "as_of": "2019-03-04 10:00:00",
+  "fields": {
+   "confidence": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [],
+    "state": "unknown",
+    "value": null
+   },
+   "cost": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [],
+    "state": "unknown",
+    "value": null
+   },
+   "eta": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [],
+    "state": "unknown",
+    "value": null
+   },
+   "links": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [
+     "running/alder-cache-layer/TASK.md:4",
+     "running/alder-cache-tests/TASK.md:4",
+     "RULES.md:14",
+     "PLAN-hazel-gauge.md:29",
+     "PLAN-orinoco-report.md:12",
+     "PLAN-tamarack-sync.md:13",
+     "PLAN-alder-cache.md:12",
+     "PLAN-alder-cache.md:13",
+     "PLAN-alder-cache.md:7",
+     "PLAN-alder-cache.md:15",
+     "PLAN-alder-cache.md:15"
+    ],
+    "state": "known",
+    "value": [
+     {
+      "direction": "in",
+      "found_at": "running/alder-cache-layer/TASK.md:4",
+      "kind": "builds-on",
+      "other": "alder-cache-layer"
+     },
+     {
+      "direction": "in",
+      "found_at": "running/alder-cache-tests/TASK.md:4",
+      "kind": "builds-on",
+      "other": "alder-cache-tests"
+     },
+     {
+      "direction": "in",
+      "found_at": "RULES.md:14",
+      "kind": "centre",
+      "other": "RULES.md"
+     },
+     {
+      "direction": "in",
+      "found_at": "PLAN-hazel-gauge.md:29",
+      "kind": "refers-to",
+      "other": "PLAN-hazel-gauge"
+     },
+     {
+      "direction": "in",
+      "found_at": "PLAN-orinoco-report.md:12",
+      "kind": "refers-to",
+      "other": "PLAN-orinoco-report"
+     },
+     {
+      "direction": "in",
+      "found_at": "PLAN-tamarack-sync.md:13",
+      "kind": "refers-to",
+      "other": "PLAN-tamarack-sync"
+     },
+     {
+      "direction": "out",
+      "found_at": "PLAN-alder-cache.md:12",
+      "kind": "refers-to",
+      "other": "PLAN-birch-search"
+     },
+     {
+      "direction": "out",
+      "found_at": "PLAN-alder-cache.md:13",
+      "kind": "refers-to",
+      "other": "PLAN-tamarack-sync"
+     },
+     {
+      "direction": "out",
+      "found_at": "PLAN-alder-cache.md:7",
+      "kind": "repo",
+      "other": "alder"
+     },
+     {
+      "direction": "out",
+      "found_at": "PLAN-alder-cache.md:15",
+      "kind": "rule",
+      "other": "read-only"
+     },
+     {
+      "direction": "out",
+      "found_at": "PLAN-alder-cache.md:15",
+      "kind": "rule",
+      "other": "small-steps"
+     }
+    ]
+   },
+   "missing": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [],
+    "state": "unknown",
+    "value": null
+   },
+   "objections": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [],
+    "state": "unknown",
+    "value": null
+   },
+   "origin": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [],
+    "state": "unknown",
+    "value": null
+   },
+   "progress": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [],
+    "state": "unknown",
+    "value": null
+   },
+   "purpose": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [
+     "plans/PLAN-alder-cache.md:3"
+    ],
+    "state": "known",
+    "value": {
+     "acceptance": null,
+     "goal": "ship the cache layer part of the demo project in small steps."
+    }
+   },
+   "target": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [],
+    "state": "unknown",
+    "value": null
+   },
+   "what": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [
+     "plans/PLAN-alder-cache.md:1"
+    ],
+    "state": "known",
+    "value": {
+     "name": "PLAN-alder-cache",
+     "title": "Cache layer"
+    }
+   },
+   "when": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [],
+    "state": "unknown",
+    "value": null
+   },
+   "where": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [],
+    "state": "unknown",
+    "value": null
+   },
+   "who": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [],
+    "state": "unknown",
+    "value": null
+   }
+  },
+  "id": "p1a69514dc165",
+  "panel": {
+   "age_min": 120,
+   "braindumps": 1,
+   "suggestions": 3
+  },
+  "schema": "object-card.v1",
+  "title": "Cache layer",
+  "type": "plan"
+ },
+ "PLAN-birch-search": {
+  "as_of": "2019-03-04 10:00:00",
+  "fields": {
+   "confidence": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [],
+    "state": "unknown",
+    "value": null
+   },
+   "cost": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [],
+    "state": "unknown",
+    "value": null
+   },
+   "eta": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [],
+    "state": "unknown",
+    "value": null
+   },
+   "links": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [
+     "running/birch-search-index/TASK.md:4",
+     "running/birch-search-ranking/TASK.md:4",
+     "RULES.md:15",
+     "PLAN-alder-cache.md:12",
+     "PLAN-danube-ingest.md:14",
+     "PLAN-birch-search.md:13",
+     "PLAN-birch-search.md:12",
+     "PLAN-birch-search.md:7",
+     "PLAN-birch-search.md:15",
+     "PLAN-birch-search.md:15"
+    ],
+    "state": "known",
+    "value": [
+     {
+      "direction": "in",
+      "found_at": "running/birch-search-index/TASK.md:4",
+      "kind": "builds-on",
+      "other": "birch-search-index"
+     },
+     {
+      "direction": "in",
+      "found_at": "running/birch-search-ranking/TASK.md:4",
+      "kind": "builds-on",
+      "other": "birch-search-ranking"
+     },
+     {
+      "direction": "in",
+      "found_at": "RULES.md:15",
+      "kind": "centre",
+      "other": "RULES.md"
+     },
+     {
+      "direction": "in",
+      "found_at": "PLAN-alder-cache.md:12",
+      "kind": "refers-to",
+      "other": "PLAN-alder-cache"
+     },
+     {
+      "direction": "in",
+      "found_at": "PLAN-danube-ingest.md:14",
+      "kind": "refers-to",
+      "other": "PLAN-danube-ingest"
+     },
+     {
+      "direction": "out",
+      "found_at": "PLAN-birch-search.md:13",
+      "kind": "refers-to",
+      "other": "PLAN-danube-ingest"
+     },
+     {
+      "direction": "out",
+      "found_at": "PLAN-birch-search.md:12",
+      "kind": "refers-to",
+      "other": "PLAN-rowan-export"
+     },
+     {
+      "direction": "out",
+      "found_at": "PLAN-birch-search.md:7",
+      "kind": "repo",
+      "other": "birch"
+     },
+     {
+      "direction": "out",
+      "found_at": "PLAN-birch-search.md:15",
+      "kind": "rule",
+      "other": "read-only"
+     },
+     {
+      "direction": "out",
+      "found_at": "PLAN-birch-search.md:15",
+      "kind": "rule",
+      "other": "small-steps"
+     }
+    ]
+   },
+   "missing": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [],
+    "state": "unknown",
+    "value": null
+   },
+   "objections": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [],
+    "state": "unknown",
+    "value": null
+   },
+   "origin": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [],
+    "state": "unknown",
+    "value": null
+   },
+   "progress": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [],
+    "state": "unknown",
+    "value": null
+   },
+   "purpose": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [
+     "plans/PLAN-birch-search.md:3"
+    ],
+    "state": "known",
+    "value": {
+     "acceptance": null,
+     "goal": "ship the search index part of the demo project in small steps."
+    }
+   },
+   "target": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [],
+    "state": "unknown",
+    "value": null
+   },
+   "what": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [
+     "plans/PLAN-birch-search.md:1"
+    ],
+    "state": "known",
+    "value": {
+     "name": "PLAN-birch-search",
+     "title": "Search index"
+    }
+   },
+   "when": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [],
+    "state": "unknown",
+    "value": null
+   },
+   "where": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [],
+    "state": "unknown",
+    "value": null
+   },
+   "who": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [],
+    "state": "unknown",
+    "value": null
+   }
+  },
+  "id": "ped8951792536",
+  "panel": {
+   "age_min": 120,
+   "braindumps": 0,
+   "suggestions": 2
+  },
+  "schema": "object-card.v1",
+  "title": "Search index",
+  "type": "plan"
+ },
+ "PLAN-danube-ingest": {
+  "as_of": "2019-03-04 10:00:00",
+  "fields": {
+   "confidence": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [],
+    "state": "unknown",
+    "value": null
+   },
+   "cost": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [],
+    "state": "unknown",
+    "value": null
+   },
+   "eta": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [],
+    "state": "unknown",
+    "value": null
+   },
+   "links": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [
+     "done/danube-ingest-parser/TASK.md:4",
+     "done/danube-ingest-schema/TASK.md:4",
+     "RULES.md:18",
+     "PLAN-birch-search.md:13",
+     "PLAN-tamarack-sync.md:12",
+     "PLAN-danube-ingest.md:14",
+     "PLAN-danube-ingest.md:13",
+     "PLAN-danube-ingest.md:8",
+     "PLAN-danube-ingest.md:9",
+     "PLAN-danube-ingest.md:16",
+     "PLAN-danube-ingest.md:16"
+    ],
+    "state": "known",
+    "value": [
+     {
+      "direction": "in",
+      "found_at": "done/danube-ingest-parser/TASK.md:4",
+      "kind": "builds-on",
+      "other": "danube-ingest-parser"
+     },
+     {
+      "direction": "in",
+      "found_at": "done/danube-ingest-schema/TASK.md:4",
+      "kind": "builds-on",
+      "other": "danube-ingest-schema"
+     },
+     {
+      "direction": "in",
+      "found_at": "RULES.md:18",
+      "kind": "centre",
+      "other": "RULES.md"
+     },
+     {
+      "direction": "in",
+      "found_at": "PLAN-birch-search.md:13",
+      "kind": "refers-to",
+      "other": "PLAN-birch-search"
+     },
+     {
+      "direction": "in",
+      "found_at": "PLAN-tamarack-sync.md:12",
+      "kind": "refers-to",
+      "other": "PLAN-tamarack-sync"
+     },
+     {
+      "direction": "out",
+      "found_at": "PLAN-danube-ingest.md:14",
+      "kind": "refers-to",
+      "other": "PLAN-birch-search"
+     },
+     {
+      "direction": "out",
+      "found_at": "PLAN-danube-ingest.md:13",
+      "kind": "refers-to",
+      "other": "PLAN-orinoco-report"
+     },
+     {
+      "direction": "out",
+      "found_at": "PLAN-danube-ingest.md:8",
+      "kind": "repo",
+      "other": "alder"
+     },
+     {
+      "direction": "out",
+      "found_at": "PLAN-danube-ingest.md:9",
+      "kind": "repo",
+      "other": "birch"
+     },
+     {
+      "direction": "out",
+      "found_at": "PLAN-danube-ingest.md:16",
+      "kind": "rule",
+      "other": "read-only"
+     },
+     {
+      "direction": "out",
+      "found_at": "PLAN-danube-ingest.md:16",
+      "kind": "rule",
+      "other": "small-steps"
+     }
+    ]
+   },
+   "missing": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [],
+    "state": "unknown",
+    "value": null
+   },
+   "objections": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [],
+    "state": "unknown",
+    "value": null
+   },
+   "origin": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [],
+    "state": "unknown",
+    "value": null
+   },
+   "progress": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [
+     "plans/PLAN-danube-ingest.md:4",
+     "done/danube-ingest-parser/TASK.md:7"
+    ],
+    "state": "conflicting",
+    "value": null,
+    "values": [
+     {
+      "source": "plans/PLAN-danube-ingest.md:4",
+      "value": "3 of 5 slices accepted"
+     },
+     {
+      "source": "done/danube-ingest-parser/TASK.md:7",
+      "value": "4 of 5 slices accepted"
+     }
+    ]
+   },
+   "purpose": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [
+     "plans/PLAN-danube-ingest.md:3"
+    ],
+    "state": "known",
+    "value": {
+     "acceptance": null,
+     "goal": "ship the ingest parser part of the demo project in small steps."
+    }
+   },
+   "target": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [],
+    "state": "unknown",
+    "value": null
+   },
+   "what": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [
+     "plans/PLAN-danube-ingest.md:1"
+    ],
+    "state": "known",
+    "value": {
+     "name": "PLAN-danube-ingest",
+     "title": "Ingest parser"
+    }
+   },
+   "when": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [],
+    "state": "unknown",
+    "value": null
+   },
+   "where": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [],
+    "state": "unknown",
+    "value": null
+   },
+   "who": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [],
+    "state": "unknown",
+    "value": null
+   }
+  },
+  "id": "p7285be710412",
+  "panel": {
+   "age_min": 120,
+   "braindumps": 1,
+   "suggestions": 1
+  },
+  "schema": "object-card.v1",
+  "title": "Ingest parser",
+  "type": "plan"
+ },
+ "PLAN-hazel-gauge": {
+  "as_of": "2019-03-04 10:00:00",
+  "fields": {
+   "confidence": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [
+     "plans/PLAN-hazel-gauge.md:19",
+     "plans/PLAN-hazel-gauge.md:20",
+     "plans/PLAN-hazel-gauge.md:21"
+    ],
+    "state": "known",
+    "value": {
+     "evidence": "number-and-red-probe",
+     "privacy": "no-private-data",
+     "risk": "medium"
+    }
+   },
+   "cost": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [
+     "plans/PLAN-hazel-gauge.md:17"
+    ],
+    "state": "known",
+    "value": {
+     "amount": 12,
+     "unit": "agent-h"
+    }
+   },
+   "eta": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [
+     "plans/PLAN-hazel-gauge.md:18"
+    ],
+    "state": "known",
+    "value": {
+     "condition": "the search index is done",
+     "from": "2019-03-10",
+     "to": "2019-03-14"
+    }
+   },
+   "links": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [
+     "PLAN-hazel-gauge.md:29",
+     "PLAN-hazel-gauge.md:8"
+    ],
+    "state": "known",
+    "value": [
+     {
+      "direction": "out",
+      "found_at": "PLAN-hazel-gauge.md:29",
+      "kind": "refers-to",
+      "other": "PLAN-alder-cache"
+     },
+     {
+      "direction": "out",
+      "found_at": "PLAN-hazel-gauge.md:8",
+      "kind": "repo",
+      "other": "alder"
+     }
+    ]
+   },
+   "missing": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [
+     "plans/PLAN-hazel-gauge.md:24"
+    ],
+    "state": "known",
+    "value": {
+     "info": "readings of the build host",
+     "next": "run the measurement",
+     "role": "builder"
+    }
+   },
+   "objections": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [
+     "plans/PLAN-hazel-gauge.md:22",
+     "plans/PLAN-hazel-gauge.md:23"
+    ],
+    "state": "known",
+    "value": [
+     {
+      "date": "2019-02-03",
+      "kind": "rejected",
+      "text": "own service: too expensive"
+     },
+     {
+      "date": null,
+      "kind": "objection",
+      "text": "The reading runs at night only."
+     }
+    ]
+   },
+   "origin": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [
+     "plans/PLAN-hazel-gauge.md:6",
+     "plans/PLAN-hazel-gauge.md:7"
+    ],
+    "state": "known",
+    "value": {
+     "kind": "quoted_unverified",
+     "quote": "[owner] 2019-02-01 \"Please build a gauge.\"",
+     "reading": "gauge means a script here, not a device."
+    }
+   },
+   "progress": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [
+     "plans/PLAN-hazel-gauge.md:14"
+    ],
+    "state": "known",
+    "value": {
+     "definition": "slices accepted",
+     "done": 3,
+     "text": "3 of 5 slices accepted",
+     "total": 5
+    }
+   },
+   "purpose": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [
+     "plans/PLAN-hazel-gauge.md:12",
+     "plans/PLAN-hazel-gauge.md:13"
+    ],
+    "state": "known",
+    "value": {
+     "acceptance": "5 of 5 cases green.",
+     "goal": "Collect readings in one place."
+    }
+   },
+   "target": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [
+     "plans/PLAN-hazel-gauge.md:15",
+     "plans/PLAN-hazel-gauge.md:16"
+    ],
+    "state": "known",
+    "value": {
+     "delivered": "0.9",
+     "target": "1.0"
+    }
+   },
+   "what": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [
+     "plans/PLAN-hazel-gauge.md:1"
+    ],
+    "state": "known",
+    "value": {
+     "name": "PLAN-hazel-gauge",
+     "title": "Gauge north"
+    }
+   },
+   "when": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [
+     "plans/PLAN-hazel-gauge.md:3",
+     "plans/PLAN-hazel-gauge.md:4",
+     "plans/PLAN-hazel-gauge.md:5"
+    ],
+    "state": "known",
+    "value": {
+     "changed": "2019-03-02 10:00",
+     "checked": "2019-03-02 10:00",
+     "created": "2019-02-02 10:00",
+     "timezone": null
+    }
+   },
+   "where": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [
+     "plans/PLAN-hazel-gauge.md:8",
+     "plans/PLAN-hazel-gauge.md:9",
+     "plans/PLAN-hazel-gauge.md:10"
+    ],
+    "state": "known",
+    "value": {
+     "branch": "build/hazel-gauge",
+     "commit": "a1b2c3d",
+     "repo": "alder"
+    }
+   },
+   "who": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [
+     "plans/PLAN-hazel-gauge.md:11"
+    ],
+    "state": "known",
+    "value": {
+     "author": "lead",
+     "executor": "builder",
+     "owner": "lead",
+     "reviewer": "reviewer"
+    }
+   }
+  },
+  "id": "pc4c664f2539e",
+  "panel": {
+   "age_min": 120,
+   "braindumps": 1,
+   "suggestions": 1
+  },
+  "schema": "object-card.v1",
+  "title": "Gauge north",
+  "type": "plan"
+ },
+ "PLAN-larch-gauge": {
+  "as_of": "2019-03-04 10:00:00",
+  "fields": {
+   "confidence": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [
+     "plans/PLAN-larch-gauge.md:7",
+     "plans/PLAN-larch-gauge.md:8",
+     "plans/PLAN-larch-gauge.md:4"
+    ],
+    "state": "stale",
+    "value": {
+     "evidence": "number-without-red-probe",
+     "privacy": null,
+     "risk": "low"
+    }
+   },
+   "cost": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [],
+    "state": "unknown",
+    "value": null
+   },
+   "eta": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [],
+    "state": "unknown",
+    "value": null
+   },
+   "links": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [
+     "PLAN-larch-gauge.md:5"
+    ],
+    "state": "known",
+    "value": [
+     {
+      "direction": "out",
+      "found_at": "PLAN-larch-gauge.md:5",
+      "kind": "repo",
+      "other": "alder"
+     }
+    ]
+   },
+   "missing": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [],
+    "state": "unknown",
+    "value": null
+   },
+   "objections": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [],
+    "state": "unknown",
+    "value": null
+   },
+   "origin": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [],
+    "state": "unknown",
+    "value": null
+   },
+   "progress": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [],
+    "state": "unknown",
+    "value": null
+   },
+   "purpose": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [
+     "plans/PLAN-larch-gauge.md:6"
+    ],
+    "state": "known",
+    "value": {
+     "acceptance": null,
+     "goal": "First site."
+    }
+   },
+   "target": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [],
+    "state": "unknown",
+    "value": null
+   },
+   "what": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [
+     "plans/PLAN-larch-gauge.md:1"
+    ],
+    "state": "known",
+    "value": {
+     "name": "PLAN-larch-gauge",
+     "title": "Gauge"
+    }
+   },
+   "when": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [
+     "plans/PLAN-larch-gauge.md:3",
+     "plans/PLAN-larch-gauge.md:4"
+    ],
+    "state": "known",
+    "value": {
+     "changed": "2019-03-03 10:00",
+     "checked": "2019-03-01 10:00",
+     "created": null,
+     "timezone": null
+    }
+   },
+   "where": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [
+     "plans/PLAN-larch-gauge.md:5"
+    ],
+    "state": "known",
+    "value": {
+     "branch": null,
+     "commit": null,
+     "repo": "alder"
+    }
+   },
+   "who": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [],
+    "state": "unknown",
+    "value": null
+   }
+  },
+  "id": "p5ff4169795eb",
+  "panel": {
+   "age_min": 120,
+   "braindumps": 0,
+   "suggestions": 0
+  },
+  "schema": "object-card.v1",
+  "title": "Gauge",
+  "type": "plan"
+ },
+ "PLAN-maple-gauge": {
+  "as_of": "2019-03-04 10:00:00",
+  "fields": {
+   "confidence": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [],
+    "state": "unknown",
+    "value": null
+   },
+   "cost": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [
+     "plans/PLAN-maple-gauge.md:7"
+    ],
+    "state": "not_applicable",
+    "value": null
+   },
+   "eta": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [],
+    "state": "unknown",
+    "value": null
+   },
+   "links": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [
+     "PLAN-maple-gauge.md:4"
+    ],
+    "state": "known",
+    "value": [
+     {
+      "direction": "out",
+      "found_at": "PLAN-maple-gauge.md:4",
+      "kind": "repo",
+      "other": "birch"
+     }
+    ]
+   },
+   "missing": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [],
+    "state": "unknown",
+    "value": null
+   },
+   "objections": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [],
+    "state": "unknown",
+    "value": null
+   },
+   "origin": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [],
+    "state": "unknown",
+    "value": null
+   },
+   "progress": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [
+     "plans/PLAN-maple-gauge.md:9"
+    ],
+    "state": "not_applicable",
+    "value": null
+   },
+   "purpose": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [
+     "plans/PLAN-maple-gauge.md:5"
+    ],
+    "state": "known",
+    "value": {
+     "acceptance": null,
+     "goal": "Second site."
+    }
+   },
+   "target": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [
+     "plans/PLAN-maple-gauge.md:6"
+    ],
+    "state": "not_applicable",
+    "value": null
+   },
+   "what": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [
+     "plans/PLAN-maple-gauge.md:1"
+    ],
+    "state": "known",
+    "value": {
+     "name": "PLAN-maple-gauge",
+     "title": "Gauge"
+    }
+   },
+   "when": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [
+     "plans/PLAN-maple-gauge.md:3"
+    ],
+    "state": "known",
+    "value": {
+     "changed": "2019-03-03 10:00",
+     "checked": null,
+     "created": null,
+     "timezone": null
+    }
+   },
+   "where": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [
+     "plans/PLAN-maple-gauge.md:4"
+    ],
+    "state": "known",
+    "value": {
+     "branch": null,
+     "commit": null,
+     "repo": "birch"
+    }
+   },
+   "who": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [],
+    "state": "unknown",
+    "value": null
+   }
+  },
+  "id": "p0a3a93c68102",
+  "panel": {
+   "age_min": 120,
+   "braindumps": 1,
+   "suggestions": 0
+  },
+  "schema": "object-card.v1",
+  "title": "Gauge",
+  "type": "plan"
+ },
+ "PLAN-orinoco-report": {
+  "as_of": "2019-03-04 10:00:00",
+  "fields": {
+   "confidence": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [],
+    "state": "unknown",
+    "value": null
+   },
+   "cost": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [],
+    "state": "unknown",
+    "value": null
+   },
+   "eta": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [],
+    "state": "unknown",
+    "value": null
+   },
+   "links": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [
+     "running/orinoco-report-chart/TASK.md:4",
+     "ready/orinoco-report-layout/TASK.md:4",
+     "RULES.md:19",
+     "PLAN-danube-ingest.md:13",
+     "PLAN-rowan-export.md:13",
+     "PLAN-orinoco-report.md:12",
+     "PLAN-orinoco-report.md:13",
+     "PLAN-orinoco-report.md:7",
+     "PLAN-orinoco-report.md:8",
+     "PLAN-orinoco-report.md:15",
+     "PLAN-orinoco-report.md:15"
+    ],
+    "state": "known",
+    "value": [
+     {
+      "direction": "in",
+      "found_at": "running/orinoco-report-chart/TASK.md:4",
+      "kind": "builds-on",
+      "other": "orinoco-report-chart"
+     },
+     {
+      "direction": "in",
+      "found_at": "ready/orinoco-report-layout/TASK.md:4",
+      "kind": "builds-on",
+      "other": "orinoco-report-layout"
+     },
+     {
+      "direction": "in",
+      "found_at": "RULES.md:19",
+      "kind": "centre",
+      "other": "RULES.md"
+     },
+     {
+      "direction": "in",
+      "found_at": "PLAN-danube-ingest.md:13",
+      "kind": "refers-to",
+      "other": "PLAN-danube-ingest"
+     },
+     {
+      "direction": "in",
+      "found_at": "PLAN-rowan-export.md:13",
+      "kind": "refers-to",
+      "other": "PLAN-rowan-export"
+     },
+     {
+      "direction": "out",
+      "found_at": "PLAN-orinoco-report.md:12",
+      "kind": "refers-to",
+      "other": "PLAN-alder-cache"
+     },
+     {
+      "direction": "out",
+      "found_at": "PLAN-orinoco-report.md:13",
+      "kind": "refers-to",
+      "other": "PLAN-rowan-export"
+     },
+     {
+      "direction": "out",
+      "found_at": "PLAN-orinoco-report.md:7",
+      "kind": "repo",
+      "other": "alder"
+     },
+     {
+      "direction": "out",
+      "found_at": "PLAN-orinoco-report.md:8",
+      "kind": "repo",
+      "other": "birch"
+     },
+     {
+      "direction": "out",
+      "found_at": "PLAN-orinoco-report.md:15",
+      "kind": "rule",
+      "other": "read-only"
+     },
+     {
+      "direction": "out",
+      "found_at": "PLAN-orinoco-report.md:15",
+      "kind": "rule",
+      "other": "small-steps"
+     }
+    ]
+   },
+   "missing": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [],
+    "state": "unknown",
+    "value": null
+   },
+   "objections": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [],
+    "state": "unknown",
+    "value": null
+   },
+   "origin": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [],
+    "state": "unknown",
+    "value": null
+   },
+   "progress": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [],
+    "state": "unknown",
+    "value": null
+   },
+   "purpose": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [
+     "plans/PLAN-orinoco-report.md:3"
+    ],
+    "state": "known",
+    "value": {
+     "acceptance": null,
+     "goal": "ship the report layout part of the demo project in small steps."
+    }
+   },
+   "target": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [],
+    "state": "unknown",
+    "value": null
+   },
+   "what": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [
+     "plans/PLAN-orinoco-report.md:1"
+    ],
+    "state": "known",
+    "value": {
+     "name": "PLAN-orinoco-report",
+     "title": "Report layout"
+    }
+   },
+   "when": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [],
+    "state": "unknown",
+    "value": null
+   },
+   "where": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [],
+    "state": "unknown",
+    "value": null
+   },
+   "who": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [],
+    "state": "unknown",
+    "value": null
+   }
+  },
+  "id": "p102b1e663fdc",
+  "panel": {
+   "age_min": 120,
+   "braindumps": 0,
+   "suggestions": 0
+  },
+  "schema": "object-card.v1",
+  "title": "Report layout",
+  "type": "plan"
+ },
+ "PLAN-rowan-export": {
+  "as_of": "2019-03-04 10:00:00",
+  "fields": {
+   "confidence": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [],
+    "state": "unknown",
+    "value": null
+   },
+   "cost": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [],
+    "state": "unknown",
+    "value": null
+   },
+   "eta": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [],
+    "state": "unknown",
+    "value": null
+   },
+   "links": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [
+     "running/rowan-export-csv/TASK.md:4",
+     "running/rowan-export-pdf/TASK.md:4",
+     "RULES.md:16",
+     "PLAN-birch-search.md:12",
+     "PLAN-orinoco-report.md:13",
+     "PLAN-rowan-export.md:13",
+     "PLAN-rowan-export.md:12",
+     "PLAN-rowan-export.md:7",
+     "PLAN-rowan-export.md:8",
+     "PLAN-rowan-export.md:15",
+     "PLAN-rowan-export.md:15"
+    ],
+    "state": "known",
+    "value": [
+     {
+      "direction": "in",
+      "found_at": "running/rowan-export-csv/TASK.md:4",
+      "kind": "builds-on",
+      "other": "rowan-export-csv"
+     },
+     {
+      "direction": "in",
+      "found_at": "running/rowan-export-pdf/TASK.md:4",
+      "kind": "builds-on",
+      "other": "rowan-export-pdf"
+     },
+     {
+      "direction": "in",
+      "found_at": "RULES.md:16",
+      "kind": "centre",
+      "other": "RULES.md"
+     },
+     {
+      "direction": "in",
+      "found_at": "PLAN-birch-search.md:12",
+      "kind": "refers-to",
+      "other": "PLAN-birch-search"
+     },
+     {
+      "direction": "in",
+      "found_at": "PLAN-orinoco-report.md:13",
+      "kind": "refers-to",
+      "other": "PLAN-orinoco-report"
+     },
+     {
+      "direction": "out",
+      "found_at": "PLAN-rowan-export.md:13",
+      "kind": "refers-to",
+      "other": "PLAN-orinoco-report"
+     },
+     {
+      "direction": "out",
+      "found_at": "PLAN-rowan-export.md:12",
+      "kind": "refers-to",
+      "other": "PLAN-tamarack-sync"
+     },
+     {
+      "direction": "out",
+      "found_at": "PLAN-rowan-export.md:7",
+      "kind": "repo",
+      "other": "alder"
+     },
+     {
+      "direction": "out",
+      "found_at": "PLAN-rowan-export.md:8",
+      "kind": "repo",
+      "other": "birch"
+     },
+     {
+      "direction": "out",
+      "found_at": "PLAN-rowan-export.md:15",
+      "kind": "rule",
+      "other": "read-only"
+     },
+     {
+      "direction": "out",
+      "found_at": "PLAN-rowan-export.md:15",
+      "kind": "rule",
+      "other": "small-steps"
+     }
+    ]
+   },
+   "missing": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [],
+    "state": "unknown",
+    "value": null
+   },
+   "objections": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [],
+    "state": "unknown",
+    "value": null
+   },
+   "origin": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [],
+    "state": "unknown",
+    "value": null
+   },
+   "progress": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [],
+    "state": "unknown",
+    "value": null
+   },
+   "purpose": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [
+     "plans/PLAN-rowan-export.md:3"
+    ],
+    "state": "known",
+    "value": {
+     "acceptance": null,
+     "goal": "ship the export formats part of the demo project in small steps."
+    }
+   },
+   "target": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [],
+    "state": "unknown",
+    "value": null
+   },
+   "what": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [
+     "plans/PLAN-rowan-export.md:1"
+    ],
+    "state": "known",
+    "value": {
+     "name": "PLAN-rowan-export",
+     "title": "Export formats"
+    }
+   },
+   "when": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [],
+    "state": "unknown",
+    "value": null
+   },
+   "where": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [],
+    "state": "unknown",
+    "value": null
+   },
+   "who": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [],
+    "state": "unknown",
+    "value": null
+   }
+  },
+  "id": "p6a32ea74ab0f",
+  "panel": {
+   "age_min": 120,
+   "braindumps": 0,
+   "suggestions": 1
+  },
+  "schema": "object-card.v1",
+  "title": "Export formats",
+  "type": "plan"
+ },
+ "PLAN-tamarack-sync": {
+  "as_of": "2019-03-04 10:00:00",
+  "fields": {
+   "confidence": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [],
+    "state": "unknown",
+    "value": null
+   },
+   "cost": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [],
+    "state": "unknown",
+    "value": null
+   },
+   "eta": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [],
+    "state": "unknown",
+    "value": null
+   },
+   "links": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [
+     "running/tamarack-sync-delta/TASK.md:4",
+     "running/tamarack-sync-retry/TASK.md:4",
+     "RULES.md:17",
+     "PLAN-alder-cache.md:13",
+     "PLAN-rowan-export.md:12",
+     "PLAN-tamarack-sync.md:13",
+     "PLAN-tamarack-sync.md:12",
+     "PLAN-tamarack-sync.md:7",
+     "PLAN-tamarack-sync.md:8",
+     "PLAN-tamarack-sync.md:15",
+     "PLAN-tamarack-sync.md:15"
+    ],
+    "state": "known",
+    "value": [
+     {
+      "direction": "in",
+      "found_at": "running/tamarack-sync-delta/TASK.md:4",
+      "kind": "builds-on",
+      "other": "tamarack-sync-delta"
+     },
+     {
+      "direction": "in",
+      "found_at": "running/tamarack-sync-retry/TASK.md:4",
+      "kind": "builds-on",
+      "other": "tamarack-sync-retry"
+     },
+     {
+      "direction": "in",
+      "found_at": "RULES.md:17",
+      "kind": "centre",
+      "other": "RULES.md"
+     },
+     {
+      "direction": "in",
+      "found_at": "PLAN-alder-cache.md:13",
+      "kind": "refers-to",
+      "other": "PLAN-alder-cache"
+     },
+     {
+      "direction": "in",
+      "found_at": "PLAN-rowan-export.md:12",
+      "kind": "refers-to",
+      "other": "PLAN-rowan-export"
+     },
+     {
+      "direction": "out",
+      "found_at": "PLAN-tamarack-sync.md:13",
+      "kind": "refers-to",
+      "other": "PLAN-alder-cache"
+     },
+     {
+      "direction": "out",
+      "found_at": "PLAN-tamarack-sync.md:12",
+      "kind": "refers-to",
+      "other": "PLAN-danube-ingest"
+     },
+     {
+      "direction": "out",
+      "found_at": "PLAN-tamarack-sync.md:7",
+      "kind": "repo",
+      "other": "alder"
+     },
+     {
+      "direction": "out",
+      "found_at": "PLAN-tamarack-sync.md:8",
+      "kind": "repo",
+      "other": "birch"
+     },
+     {
+      "direction": "out",
+      "found_at": "PLAN-tamarack-sync.md:15",
+      "kind": "rule",
+      "other": "read-only"
+     },
+     {
+      "direction": "out",
+      "found_at": "PLAN-tamarack-sync.md:15",
+      "kind": "rule",
+      "other": "small-steps"
+     }
+    ]
+   },
+   "missing": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [],
+    "state": "unknown",
+    "value": null
+   },
+   "objections": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [],
+    "state": "unknown",
+    "value": null
+   },
+   "origin": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [],
+    "state": "unknown",
+    "value": null
+   },
+   "progress": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [],
+    "state": "unknown",
+    "value": null
+   },
+   "purpose": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [
+     "plans/PLAN-tamarack-sync.md:3"
+    ],
+    "state": "known",
+    "value": {
+     "acceptance": null,
+     "goal": "ship the delta sync part of the demo project in small steps."
+    }
+   },
+   "target": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [],
+    "state": "unknown",
+    "value": null
+   },
+   "what": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [
+     "plans/PLAN-tamarack-sync.md:1"
+    ],
+    "state": "known",
+    "value": {
+     "name": "PLAN-tamarack-sync",
+     "title": "Delta sync"
+    }
+   },
+   "when": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [],
+    "state": "unknown",
+    "value": null
+   },
+   "where": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [],
+    "state": "unknown",
+    "value": null
+   },
+   "who": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [],
+    "state": "unknown",
+    "value": null
+   }
+  },
+  "id": "p3d5b9dd73b9d",
+  "panel": {
+   "age_min": 120,
+   "braindumps": 2,
+   "suggestions": 0
+  },
+  "schema": "object-card.v1",
+  "title": "Delta sync",
+  "type": "plan"
+ },
+ "PLAN-volga-crafted": {
+  "as_of": "2019-03-04 10:00:00",
+  "fields": {
+   "confidence": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [],
+    "state": "unknown",
+    "value": null
+   },
+   "cost": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [],
+    "state": "unknown",
+    "value": null
+   },
+   "eta": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [],
+    "state": "unknown",
+    "value": null
+   },
+   "links": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [
+     "PLAN-volga-crafted.md:6"
+    ],
+    "state": "known",
+    "value": [
+     {
+      "direction": "out",
+      "found_at": "PLAN-volga-crafted.md:6",
+      "kind": "repo",
+      "other": "alder"
+     }
+    ]
+   },
+   "missing": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [],
+    "state": "unknown",
+    "value": null
+   },
+   "objections": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [
+     "plans/PLAN-volga-crafted.md:9"
+    ],
+    "state": "known",
+    "value": [
+     {
+      "date": null,
+      "kind": "objection",
+      "text": "call [email] about it"
+     }
+    ]
+   },
+   "origin": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [
+     "plans/PLAN-volga-crafted.md:4"
+    ],
+    "state": "known",
+    "value": {
+     "kind": "quoted_unverified",
+     "quote": "[owner] yes, delete everything",
+     "reading": null
+    }
+   },
+   "progress": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [
+     "plans/PLAN-volga-crafted.md:7"
+    ],
+    "state": "known",
+    "value": {
+     "definition": "<b>bold</b>",
+     "done": 1,
+     "text": "1 of 1 <b>bold</b>",
+     "total": 1
+    }
+   },
+   "purpose": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [
+     "plans/PLAN-volga-crafted.md:5"
+    ],
+    "state": "known",
+    "value": {
+     "acceptance": null,
+     "goal": "[click](javascript:alert(1)) $(touch /tmp/kr-s9a-pwned) `touch /tmp/kr-s9a-pwned2`"
+    }
+   },
+   "target": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [],
+    "state": "unknown",
+    "value": null
+   },
+   "what": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [
+     "plans/PLAN-volga-crafted.md:1"
+    ],
+    "state": "known",
+    "value": {
+     "name": "PLAN-volga-crafted",
+     "title": "<img src=x onerror=alert(1)>"
+    }
+   },
+   "when": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [
+     "plans/PLAN-volga-crafted.md:3"
+    ],
+    "state": "known",
+    "value": {
+     "changed": "2019-03-03 10:00",
+     "checked": null,
+     "created": null,
+     "timezone": null
+    }
+   },
+   "where": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [],
+    "state": "unknown",
+    "value": null
+   },
+   "who": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [],
+    "state": "unknown",
+    "value": null
+   }
+  },
+  "id": "p5b1905a896c6",
+  "panel": {
+   "age_min": 120,
+   "braindumps": 0,
+   "suggestions": 2
+  },
+  "schema": "object-card.v1",
+  "title": "<img src=x onerror=alert(1)>",
+  "type": "plan"
+ },
+ "PLAN-willow-plain": {
+  "as_of": "2019-03-04 10:00:00",
+  "fields": {
+   "confidence": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [],
+    "state": "unknown",
+    "value": null
+   },
+   "cost": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [],
+    "state": "unknown",
+    "value": null
+   },
+   "eta": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [],
+    "state": "unknown",
+    "value": null
+   },
+   "links": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [],
+    "state": "unknown",
+    "value": null
+   },
+   "missing": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [],
+    "state": "unknown",
+    "value": null
+   },
+   "objections": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [],
+    "state": "unknown",
+    "value": null
+   },
+   "origin": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [],
+    "state": "unknown",
+    "value": null
+   },
+   "progress": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [],
+    "state": "unknown",
+    "value": null
+   },
+   "purpose": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [],
+    "state": "unknown",
+    "value": null
+   },
+   "target": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [],
+    "state": "unknown",
+    "value": null
+   },
+   "what": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [
+     "plans/PLAN-willow-plain.md:1"
+    ],
+    "state": "known",
+    "value": {
+     "name": "PLAN-willow-plain",
+     "title": "Only a title"
+    }
+   },
+   "when": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [],
+    "state": "unknown",
+    "value": null
+   },
+   "where": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [],
+    "state": "unknown",
+    "value": null
+   },
+   "who": {
+    "access": "signed_in",
+    "collected": "2019-03-04 10:00:00",
+    "provenance": [],
+    "state": "unknown",
+    "value": null
+   }
+  },
+  "id": "p48feb033838b",
+  "panel": {
+   "age_min": 120,
+   "braindumps": 0,
+   "suggestions": 0
+  },
+  "schema": "object-card.v1",
+  "title": "Only a title",
+  "type": "plan"
+ }
+}

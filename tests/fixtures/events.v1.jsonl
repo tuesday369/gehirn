@@ -1,0 +1,20 @@
+e config","agent":"claude-code","src":"hook"}
+{"v":1,"at":"2026-10-25T20:30:00","kind":"start","agent":"claude-code","src":"hook"}
+{"v":1,"at":"2026-10-25T20:30:20","kind":"step","agent":"claude-code","src":"hook","text":"reading the cache config"}
+{"v":1,"at":"2026-10-25T20:30:41","kind":"tool","agent":"claude-code","src":"hook","name":"Read","path":"gehirn/cache.py"}
+{"v":1,"at":"2026-10-25T20:31:10","kind":"tool","agent":"claude-code","src":"hook","name":"Edit","path":"gehirn/cache.py"}
+{"v":1,"at":"2026-10-25T20:31:50","kind":"step","agent":"claude-code","src":"hook","text":"note to self: ask ops.duty@build-host.example about the rollout"}
+{"v":1,"at":"2026-10-25T20:32:05","kind":"tool","agent":"claude-code","src":"hook","name":"Bash"}
+{"v":1,"at":"2026-10-25T20:32:40","kind":"error","agent":"claude-code","src":"hook","text":"request failed, header was Authorization: sk-demo-Zq3Rt7Xk9Lm2Pv5Wn8Bc4Hd6Jf1Gs0Ya3Ue7Oi2"}
+{"v":1,"at":"2026-10-25T20:33:15","kind":"test","agent":"claude-code","src":"hook","passed":11,"total":12,"red_probe":"not-shown"}
+{"v":1,"at":"2026-10-25T20:34:00","kind":"commit","agent":"claude-code","src":"git","repo":"alder","sha":"3f9a2c1","subject":"Cache: expire entries after one hour, call +1 555 0100"}
+{"v":1,"at":"2026-10-25T20:34:30","kind":"step","agent":"claude-code","src":"hook","text":"site survey at 48.0000, 11.0000"}
+{"v":1,"at":"2026-10-25T20:34:50","kind":"step","agent":"claude-code","src":"hook","text":"Password: demo-value-Hq7Zt2Lm"}
+{"v":1,"at":"2026-10-25T20:35:10","kind":"step","agent":"claude-code","src":"hook","text":"build id Dk4Xq9Lm2Pv5Wn8Bc4Hd6Jf1Gs0Ya3Ue7Oi2Rt7Zk9Xq9Lm2Pv5Wn8Bc4Hd6Jf1Gs0Ya3Ue7Oi2Rt7Zk9Xq9Lm2Pv5Wn8Bc4Hd6J"}
+{"v":1,"at":"2026-10-25T20:35:40","kind":"gate","agent":"claude-code","src":"cli","gate":"T1","result":"pass","count":"12 of 12"}
+{"v":1,"at":"2026-10-25T20:36:10","kind":"test","agent":"claude-code","src":"hook","passed":12,"total":12,"red_probe":"seen"}
+{"v":1,"at":"2026-10-25T20:36:30","kind":"teleport","agent":"codex","src":"cli"}
+{"v":1,"at":"2026-10-25T20:36:40","kind":"step","agent":"codex","src":"cli"}
+this line is not json at all
+{"v":1,"at":"2026-10-25T23:59:59","kind":"step","agent":"codex","src":"wrapper","text":"a line from the future"}
+{"v":1,"at":"2026-10-25T20:37:00","kind":"end","agent":"claude-code","src":"hook","result":"done"}

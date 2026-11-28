@@ -1,0 +1,155 @@
+{
+ "v": 1,
+ "id": "a1b2c3d4e5f60",
+ "name": "alder-cache-tests",
+ "agent": "claude-code",
+ "l": "fresh",
+ "la": 1,
+ "stand": "2026-10-25T20:38:00",
+ "observed": [
+  "start",
+  "end",
+  "tool",
+  "commit",
+  "test"
+ ],
+ "not_observed": [],
+ "steps": [
+  {
+   "at": "2026-10-25T20:30:00",
+   "kind": "start",
+   "art": "start",
+   "text": ""
+  },
+  {
+   "at": "2026-10-25T20:30:41",
+   "kind": "tool",
+   "art": "read",
+   "text": "Read gehirn/cache.py"
+  },
+  {
+   "at": "2026-10-25T20:31:10",
+   "kind": "tool",
+   "art": "write",
+   "text": "Edit gehirn/cache.py"
+  },
+  {
+   "at": "2026-10-25T20:32:40",
+   "kind": "error",
+   "art": "error",
+   "text": "request failed, header was Authorization: [key]"
+  },
+  {
+   "at": "2026-10-25T20:33:15",
+   "kind": "test",
+   "art": "test",
+   "text": "11 of 12"
+  },
+  {
+   "at": "2026-10-25T20:34:00",
+   "kind": "commit",
+   "art": "commit",
+   "text": "alder 3f9a2c1 Cache: expire entries after one hour"
+  },
+  {
+   "at": "2026-10-25T20:36:10",
+   "kind": "test",
+   "art": "test",
+   "text": "12 of 12"
+  }
+ ],
+ "steps_unrecognised": 0,
+ "steps_cut": false,
+ "files": [
+  {
+   "path": "gehirn/cache.py",
+   "add": 6,
+   "del": 2
+  }
+ ],
+ "diff": {
+  "cut": false,
+  "unrecognised_lines": 0,
+  "files": [
+   {
+    "path": "gehirn/cache.py",
+    "hunks": [
+     {
+      "old": [
+       10,
+       4
+      ],
+      "new": [
+       10,
+       8
+      ],
+      "lines": [
+       [
+        " ",
+        "def expire(entries, now):"
+       ],
+       [
+        "-",
+        "    return entries"
+       ],
+       [
+        "+",
+        "    limit = now - 3600"
+       ],
+       [
+        "+",
+        "    return [e for e in entries if e.at >= limit]"
+       ],
+       [
+        " ",
+        ""
+       ]
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "gates": {
+  "branch": "build/alder-cache-tests",
+  "items": [
+   {
+    "gate": "T1",
+    "result": "pass",
+    "count": "12 of 12",
+    "proof": "reported"
+   },
+   {
+    "gate": "T2",
+    "result": "unknown",
+    "count": null,
+    "proof": "unknown"
+   },
+   {
+    "gate": "T3",
+    "result": "unknown",
+    "count": null,
+    "proof": "unknown"
+   },
+   {
+    "gate": "T4",
+    "result": "pass",
+    "count": "12 of 12",
+    "proof": "proven"
+   },
+   {
+    "gate": "T5",
+    "result": "unknown",
+    "count": null,
+    "proof": "unknown"
+   },
+   {
+    "gate": "T6",
+    "result": "unknown",
+    "count": null,
+    "proof": "unknown"
+   }
+  ]
+ },
+ "note": "shape of /gehirn/work/<id>.json; art is one of start|end|read|write|test|tool|error|step|commit|gate; proof is proven (red probe seen) | reported (not shown) | unknown; all values invented"
+}

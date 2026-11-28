@@ -1,0 +1,51 @@
+# Cases of the redaction, checked by tools/redaction_cases.py against gehirn.redact.redact_free.
+# expected: `hidden` = the text in column 2 must NOT survive, `shown` = it must survive (a known gap).
+# \n and \uXXXX in columns are decoded. All samples are invented. Columns: expected, text that must be gone/present, class, sample.
+expected	text	class	sample
+hidden	sk-demo-0123456789abcdefghijABCDEFGHIJ0123456789	API key with a known prefix	key sk-demo-0123456789abcdefghijABCDEFGHIJ0123456789 end
+hidden	hunter2	value after a secret word and a colon	token: hunter2
+hidden	abcdef123456	value after a secret word inside a URL	https://example.org/x?api_key=abcdef123456&x=1
+hidden	dBjftJeZ4CVPmB92K27uhbUJU1p1r_wW1gFWFOEjXk	long mixed run (the signature of a JWT-like token)	eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiIxMjM0NTY3ODkwIn0.dBjftJeZ4CVPmB92K27uhbUJU1p1r_wW1gFWFOEjXk
+hidden	someone@example.org	mail address	mail: someone@example.org
+hidden	555 0100	phone number with a leading plus	call +1 555 0100 now
+hidden	555\u00090100	phone number with a leading plus, groups joined by a tab	call +1\u0009555\u00090100 now
+hidden	555\u16800100	phone number with a leading plus, groups joined by an ogham space mark	call +1\u1680555\u16800100 now
+hidden	48.0000	coordinate pair with four decimals each	at 48.0000, 11.0000 here
+hidden	alice	home folder in a path	home /ho\u006de/alice/work/x.txt
+hidden	daughter	family word	my daughter goes to school
+hidden	hunter2	table column under a secret header	| Name | Token |\n|---|---|\n| a | hunter2 |
+shown	hunter2	secret word without a colon or equals sign	my password is hunter2
+shown	abc.def.ghi	bearer credential without a colon	Authorization: Bearer abc.def.ghi
+shown	hunter2	look-alike letter in the secret word	passw\u043erd: hunter2
+shown	hunter2	spaced-out secret word	p a s s w o r d: hunter2
+hidden	hunter2	secret word in German (the word lists hold English and German)	Passwort: hunter2
+shown	a3f5c9d8e7b6a5f4c3d2e1f0a9b8c7d6e5f4a3b2	40 hex digits without capitals (looks like a commit id)	id a3f5c9d8e7b6a5f4c3d2e1f0a9b8c7d6e5f4a3b2
+shown	someone at example dot org	mail address spelled out	mail: someone at example dot org
+shown	0171 3920004	national phone number without a plus	call 0171 3920004 now
+shown	(030) 23125123	phone number with an area code in brackets	call (030) 23125123 now
+shown	48.00, 11.00	coordinates with two decimals	at 48.00, 11.00 here
+shown	52\u00b031\u203212\u2033N	coordinates in degrees and minutes	at 52\u00b031\u203212\u2033N 13\u00b024\u203218\u2033E here
+shown	48.0001	coordinate with a label word between the numbers	at lat 48.0001 and lon 11.0001
+shown	192.168.1.20	IPv4 address	server 192.168.1.20 is up
+shown	build-box.example.org	host name	host build-box.example.org
+shown	Anna	personal name after a family word	my daughter Anna goes to school
+hidden	Familie	family word in German	Familie Anna geht zur Schule
+shown	1 Example Street	street address	address: 1 Example Street
+shown	EFGHIJ0123456789xyz	rest of a key that was split by a space	key sk-demo-0123456789abcdefghijABCD EFGHIJ0123456789xyz end
+shown	hunter2	secret word in a third language (the word lists hold English and German)	mot de passe: hunter2
+shown	fille	family word in a third language	ma fille va a l'ecole
+shown	hunter2	secret word in German other than Passwort	Kennwort: hunter2
+shown	hunter2	key written URL-encoded	token%3Dhunter2
+shown	11,5755	coordinates with a decimal comma	at 48,1374 11,5755 here
+shown	Stieftochter	family word inside a longer word	my Stieftochter goes to school
+shown	sons	family word in the plural (only the singular is listed)	two sons play
+shown	Qm4-blue-otter-17	secret word in double quotes (JSON)	{"password": "Qm4-blue-otter-17"}
+shown	Vb2-red-fox-88	secret word in single quotes (Python)	cfg = {'secret': 'Vb2-red-fox-88'}
+shown	Hx7-quiet-river-42	secret word inside a longer name	DB_PASSWORD_PROD = "Hx7-quiet-river-42"
+shown	Hx7quietriver42	short form of a secret word	db_pass: "Hx7quietriver42"
+shown	ZGVwbG95Okh1bnRlcjItcXVpZXQ=	basic credential in a header	Authorization: Basic ZGVwbG95Okh1bnRlcjItcXVpZXQ=
+shown	Ab3dEf6hIj9kLm2nOp5q	short token with an unknown prefix	token_x glpat-Ab3dEf6hIj9kLm2nOp5q
+shown	bPxRfiCYEXAMPLEKEY	key with a slash in it	aws_secret_access_key = wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY
+shown	MIIEvQIBADANBgkq+hkiG9w0BAQEFAASC/ktTB9xQm2Lp7Rz4Wv+Hs8Ja3Nd6Fq/Ue1Yc0Kb	body line of a private key block	MIIEvQIBADANBgkq+hkiG9w0BAQEFAASC/ktTB9xQm2Lp7Rz4Wv+Hs8Ja3Nd6Fq/Ue1Yc0Kb
+shown	/Users/demo-user	home folder on macOS	open /Users/demo-user/notes.txt
+shown	Users\demo-user	home folder on Windows	C:\Users\demo-user\Documents

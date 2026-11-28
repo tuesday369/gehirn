@@ -1,0 +1,4 @@
+firing.js in this folder is an unchanged copy of gehirn/static/firing.js from branch build/nr75-web3d-b, commit 280c598
+(last change to that file: f59b14c), sha256 3d15fdf20f3bf017d355a93210768a8c9359607445b0fd912d5e890bd37ec874.
+It is the JavaScript reference of the differential test (core/tools/gen_corpus.py runs it under node). When the strand-B file changes,
+replace this copy, update this note and run core/diff.sh again; any difference is a finding about one of the two files.
